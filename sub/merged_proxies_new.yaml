@@ -1077,7 +1077,7 @@ proxies:
   skip-cert-verify: true
   sni: www.biliimg.com
   type: trojan
-- name: None_None_trojan_10170
+- name: United States_San Francisco_trojan_10170
   network: ws
   password: ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f
   port: 8443
@@ -1179,7 +1179,7 @@ proxies:
   skip-cert-verify: true
   sni: www.biliimg.com
   type: trojan
-- name: Taiwan_Puli_trojan_10183
+- name: Taiwan_Yuanlin_trojan_10183
   network: tcp
   password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
   port: 443
@@ -2757,7 +2757,7 @@ proxies:
   skip-cert-verify: true
   sni: www.biliimg.com
   type: trojan
-- name: Taiwan_Puli_trojan_11183
+- name: Taiwan_Yuanlin_trojan_11183
   network: tcp
   password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
   port: 443
@@ -3310,7 +3310,7 @@ proxy-groups:
   - Chile_None_trojan_10167
   - Chile_None_trojan_10168
   - Chile_None_trojan_10169
-  - None_None_trojan_10170
+  - United States_San Francisco_trojan_10170
   - United States_None_trojan_10171
   - Chile_None_trojan_10172
   - Chile_None_trojan_10173
@@ -3323,7 +3323,7 @@ proxy-groups:
   - Chile_None_trojan_10180
   - Chile_None_trojan_10181
   - Chile_None_trojan_10182
-  - Taiwan_Puli_trojan_10183
+  - Taiwan_Yuanlin_trojan_10183
   - Ukraine_None_vmess_10184
   - Ukraine_None_ss_10185
   - United States_Los Angeles_vmess_10186
@@ -3550,7 +3550,7 @@ proxy-groups:
   - Chile_None_trojan_11180
   - Chile_None_trojan_11181
   - Chile_None_trojan_11182
-  - Taiwan_Puli_trojan_11183
+  - Taiwan_Yuanlin_trojan_11183
   - Ukraine_None_vmess_11184
   - Ukraine_None_ss_11185
   - United States_Los Angeles_vmess_11186
@@ -3765,7 +3765,7 @@ proxy-groups:
   - Chile_None_trojan_10167
   - Chile_None_trojan_10168
   - Chile_None_trojan_10169
-  - None_None_trojan_10170
+  - United States_San Francisco_trojan_10170
   - United States_None_trojan_10171
   - Chile_None_trojan_10172
   - Chile_None_trojan_10173
@@ -3778,7 +3778,7 @@ proxy-groups:
   - Chile_None_trojan_10180
   - Chile_None_trojan_10181
   - Chile_None_trojan_10182
-  - Taiwan_Puli_trojan_10183
+  - Taiwan_Yuanlin_trojan_10183
   - Ukraine_None_vmess_10184
   - Ukraine_None_ss_10185
   - United States_Los Angeles_vmess_10186
@@ -4005,7 +4005,7 @@ proxy-groups:
   - Chile_None_trojan_11180
   - Chile_None_trojan_11181
   - Chile_None_trojan_11182
-  - Taiwan_Puli_trojan_11183
+  - Taiwan_Yuanlin_trojan_11183
   - Ukraine_None_vmess_11184
   - Ukraine_None_ss_11185
   - United States_Los Angeles_vmess_11186
